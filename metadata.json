@@ -1,0 +1,6 @@
+{
+  "name": "ChederCoach — Grade 5 Classroom Simulation",
+  "description": "Interactive Grade 5 Charedi classroom discipline simulation with proximity-aware spatial audio, live teacher stream coaching, and realistic student reactions.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
